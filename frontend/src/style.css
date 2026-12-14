@@ -1,0 +1,399 @@
+
+/* ========================================
+   Global Styles
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f4e9;
+  color: #173b2d;
+  font: 16px system-ui, sans-serif;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 28px;
+}
+
+h2 {
+  font-size: 26px;
+  letter-spacing: -1px;
+  margin: 12px 0 20px;
+}
+
+
+/* ========================================
+   Header and Branding
+======================================== */
+
+header {
+  max-width: 1100px;
+  margin: auto;
+  padding: 24px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #d6ddca;
+}
+
+.brand {
+  font-size: 24px;
+  font-weight: 850;
+  color: inherit;
+  text-decoration: none;
+  letter-spacing: -1px;
+}
+
+.brand span {
+  color: #608b37;
+}
+
+.brand small {
+  font-size: 12px;
+  background: #dce9b4;
+  padding: 4px 7px;
+  border-radius: 8px;
+}
+
+.local,
+.eyebrow,
+.step,
+.field {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.local {
+  color: #547443;
+}
+
+
+/* ========================================
+   Hero Section
+======================================== */
+
+.hero {
+  position: relative;
+  padding: 52px 0 34px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero h1 {
+  font-size: clamp(54px, 8vw, 100px);
+  line-height: 0.95;
+  letter-spacing: -0.07em;
+  margin: 20px 0;
+}
+
+.hero em {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: #668b3d;
+}
+
+.hero p {
+  max-width: 510px;
+  line-height: 1.6;
+  color: #4f6252;
+}
+
+.orbit {
+  position: absolute;
+  right: 8%;
+  top: 18%;
+  font-size: 180px;
+  color: #b9d58a;
+  animation: float 5s ease-in-out infinite;
+  z-index: -1;
+}
+
+
+/* ========================================
+   Classification Workspace
+======================================== */
+
+.workspace {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 18px;
+}
+
+form,
+aside {
+  background: #fffef8;
+  border: 1px solid #dce0d0;
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 8px 25px #173b2d08;
+}
+
+aside {
+  background: #e6edcf;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+/* ========================================
+   Image Upload and Drag-and-Drop
+======================================== */
+
+.drop {
+  position: relative;
+  min-height: 180px;
+  border: 2px dashed #b9c7a6;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  cursor: pointer;
+  overflow: hidden;
+  color: #58704d;
+  transition: 0.2s;
+}
+
+.drop:hover,
+.drag,
+.drop:focus-within {
+  background: #edf3db;
+  border-color: #527e32;
+}
+
+.drop input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+}
+
+.drop img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+
+.upload {
+  font-size: 32px;
+  background: #e6edcf;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  text-align: center;
+}
+
+
+/* ========================================
+   Description Input
+======================================== */
+
+.field {
+  display: block;
+  margin: 24px 0 16px;
+}
+
+.field input {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 15px;
+  border: 1px solid #cbd4bd;
+  border-radius: 10px;
+  font: 16px system-ui;
+  background: white;
+}
+
+
+/* ========================================
+   Buttons
+======================================== */
+
+button {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  border-radius: 12px;
+  background: #234b35;
+  color: white;
+  font: 700 16px system-ui;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: #376343;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+/* ========================================
+   Classification Results and Empty State
+======================================== */
+
+.empty,
+.symbol {
+  font-size: 75px;
+  color: #719648;
+  animation: float 4s ease-in-out infinite;
+}
+
+.result {
+  animation: appear 0.35s ease-out;
+}
+
+.result .symbol {
+  color: var(--bin);
+}
+
+.result a,
+footer a {
+  color: #234b35;
+  font-weight: 700;
+}
+
+.note,
+footer {
+  font-size: 13px;
+  color: #52624c;
+}
+
+.error {
+  color: #a12e25;
+}
+
+
+/* ========================================
+   Waste Category Colours
+======================================== */
+
+.blue {
+  --bin: #3975ad;
+}
+
+.green {
+  --bin: #498447;
+}
+
+.black {
+  --bin: #333;
+}
+
+.other {
+  --bin: #b57532;
+}
+
+
+/* ========================================
+   Waste Category Legend
+======================================== */
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 24px;
+  font-size: 13px;
+}
+
+.legend i {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  margin-right: 5px;
+  background: var(--bin);
+}
+
+
+/* ========================================
+   Footer
+======================================== */
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 26px 0;
+  gap: 12px;
+}
+
+
+/* ========================================
+   Animations
+======================================== */
+
+@keyframes float {
+  50% {
+    transform: translateY(-10px) rotate(5deg);
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ========================================
+   Responsive Design
+======================================== */
+
+@media (max-width: 700px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .orbit {
+    font-size: 100px;
+    right: 0;
+    opacity: 0.5;
+  }
+
+  .local {
+    display: none;
+  }
+
+  form,
+  aside {
+    padding: 20px;
+  }
+
+  footer {
+    flex-wrap: wrap;
+  }
+}
+
+
+/* ========================================
+   Accessibility - Reduced Motion
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

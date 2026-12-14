@@ -1,0 +1,39 @@
+{
+  "duplicates_removed": 19,
+  "conflicting_groups_removed": 3,
+  "remaining_images": 15493,
+  "conflicts": [
+    {
+      "image": "white-glass\\white-glass129.jpg",
+      "original_class": "plastic",
+      "conflicting_class": "white-glass",
+      "hash": "e971f4f8f50e960e454ea724cec922fc2988bbf4027aa48b553e139bb5890968"
+    },
+    {
+      "image": "white-glass\\white-glass412.jpg",
+      "original_class": "metal",
+      "conflicting_class": "white-glass",
+      "hash": "81546d1362d75fc60718e5852593c58f66f813e8c1e9d1eae6871fedb02e2868"
+    },
+    {
+      "image": "white-glass\\white-glass761.jpg",
+      "original_class": "plastic",
+      "conflicting_class": "white-glass",
+      "hash": "c41b99aec8a3257c8668a2144ebbaf8042018f0a85d88e22bf4e413b43693dd8"
+    }
+  ],
+  "class_distribution": {
+    "battery": 945,
+    "biological": 985,
+    "brown-glass": 607,
+    "cardboard": 891,
+    "clothes": 5324,
+    "green-glass": 614,
+    "metal": 768,
+    "paper": 1050,
+    "plastic": 863,
+    "shoes": 1977,
+    "trash": 697,
+    "white-glass": 772
+  }
+}
